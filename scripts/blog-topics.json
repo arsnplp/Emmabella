@@ -1,13 +1,5 @@
 [
   {
-    "slug": "massage-balinais-puyricard-venelles",
-    "service": "Massage balinais : ce qui le distingue des autres massages",
-    "tag": "Massages bien-être",
-    "keyword": "massage balinais Puyricard",
-    "image": "massagecorpblog",
-    "imageAlt": "Massage balinais à l'institut Emmabella, près de Puyricard"
-  },
-  {
     "slug": "idees-cadeaux-noel-institut-beaute-aix",
     "service": "Idées cadeaux beauté pour Noël : offrir un soin en institut",
     "tag": "Idées cadeaux",
@@ -30,5 +22,53 @@
     "keyword": "combien de séances madérothérapie Rognes",
     "image": "cure-maderotherapie-blog",
     "imageAlt": "Séance de madérothérapie à Venelles, près de Rognes"
+  },
+  {
+    "slug": "rehaussement-cils-ou-extensions-meyrargues",
+    "service": "Rehaussement de cils ou extensions : comment choisir selon ses cils",
+    "tag": "Regard",
+    "keyword": "rehaussement ou extensions de cils Meyrargues",
+    "image": "rehaussement-de-cils-blog",
+    "imageAlt": "Rehaussement de cils ou extensions chez Emmabella, près de Meyrargues"
+  },
+  {
+    "slug": "reflexologie-plantaire-premiere-seance-eguilles",
+    "service": "Première séance de réflexologie plantaire : comment ça se passe",
+    "tag": "Bien-être",
+    "keyword": "première séance réflexologie plantaire Éguilles",
+    "image": "reflexologie-plantaire-blog",
+    "imageAlt": "Séance de réflexologie plantaire à Venelles, près d’Éguilles"
+  },
+  {
+    "slug": "entretien-extensions-cils-au-quotidien",
+    "service": "Extensions de cils : les bons gestes d’entretien au quotidien",
+    "tag": "Extensions de cils",
+    "keyword": "entretien extensions de cils conseils",
+    "image": "exention-de-cils-blog",
+    "imageAlt": "Conseils d’entretien des extensions de cils chez Emmabella à Venelles"
+  },
+  {
+    "slug": "massage-visage-teint-terne-hiver-saint-cannat",
+    "service": "Massage du visage en hiver : retrouver un teint lumineux",
+    "tag": "Soins visage",
+    "keyword": "massage visage teint terne Saint-Cannat",
+    "image": "massage-visage-blog",
+    "imageAlt": "Massage du visage pour un teint lumineux en hiver, près de Saint-Cannat"
+  },
+  {
+    "slug": "sourcils-clairsemes-solutions-institut",
+    "service": "Sourcils clairsemés : quelles solutions en institut",
+    "tag": "Sourcils",
+    "keyword": "sourcils clairsemés solution institut Aix-en-Provence",
+    "image": "restructuration-sourcils-blog",
+    "imageAlt": "Solutions pour sourcils clairsemés chez Emmabella près d’Aix-en-Provence"
+  },
+  {
+    "slug": "massage-assis-qvt-entreprise-aix",
+    "service": "Massage assis en entreprise : un geste concret pour la qualité de vie au travail",
+    "tag": "Bien-être en entreprise",
+    "keyword": "massage assis QVT entreprise Aix-en-Provence",
+    "image": "massageassis",
+    "imageAlt": "Massage assis en entreprise près d’Aix-en-Provence par Emmabella"
   }
 ]
